@@ -1,12 +1,10 @@
 ---
-title: Feedback Functions: Scaling LLM Evaluations Programmatically
+title: Feedback Functions Scaling LLM Evaluations Programmatically
 date: 2026-11-28
 summary: Scaling Evaluations.
 tags: AI, RAG, LLM Correctness, 
 ---
 
-
-# 
 
 *Moving from manual validation to continuous evaluation in production-grade RAG applications.*
 
